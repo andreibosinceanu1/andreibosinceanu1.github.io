@@ -1,0 +1,9 @@
+title: Andrei Bosinceanu
+author: Andrei Bosinceanu
+email: andrei.bo.privacy@gmail.com
+description: >-
+  Principal Cybersecurity & Cyber-Physical Architect | Securing Critical Infrastructure from Copper to Cloud (L1-L7) | Zero-Trust, IT/OT & Resilience.
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
